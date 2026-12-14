@@ -1,0 +1,15 @@
+﻿.vs/
+**/Debug/
+**/Release/
+**/x64/
+**/Win32/
+*.user
+*.suo
+*.pdb
+*.obj
+*.iobj
+*.ipdb
+*.tlog/
+*.exe
+*.ilk
+*.recipe
